@@ -33,20 +33,20 @@ Es stehht der I2C-Bis, SPI-Bus GND, +3.3V, +5V und der geschaltete GND zur Verf√
 
 | Bezeichnung | Wert | Bauform | Datenblatt | Link |
 | -------- | -------- | ------ |  ---- | --- |
-|  C1, C3-C5 | 100nF | MD:C_0603_1608Metric   |    |  |
+|  C1, C3-C5 | 100nF | SMD:C_0603_1608Metric   |    |  |
 |  C2, C6	 |  10uF | THT:CP_Radial_D5.0mm_P2.00mm |  | |
 |  C7	     |   1uF | SMD:C_0805_2012Metric |	 | |
 |  J1-J6     | Conn_01x02 | W237-102                   |	https://cdn-reichelt.de/documents/datenblatt/C100/AKL073%23RIA.pdf		|	https://www.reichelt.de/fahrstuhlklemme-2-pol-4-mm-rm-5-08-akl-073-02-p36620.html |
-|   J7	     | Conn_02x05_Odd_Even | PinHeader_2x05_P2.54mm_Vertical |	https://cdn-reichelt.de/documents/datenblatt/C140/DS_MPE_087.pdf	|	https://www.reichelt.de/stiftleisten-2-54-mm-2x05-gerade-mpe-087-2-010-p119895.html |
-|   J8	     | Conn_02x06_Odd_Even | PinHeader_2x06_P2.54mm_Vertical | |				|
+|   J7	     | Conn_02x05_Odd_Even | PinHeader_2x05_P2.54mm |	https://cdn-reichelt.de/documents/datenblatt/C140/DS_MPE_087.pdf	|	https://www.reichelt.de/stiftleisten-2-54-mm-2x05-gerade-mpe-087-2-010-p119895.html |
+|   J8	     | Conn_02x06_Odd_Even | PinHeader_2x06_P2.54mm | |				|
 |   PS1	     | AC-DC-Wandler	| AC-DC_Wandler |	|	https://de.aliexpress.com/item/33030791040.html |
 |   Q1	     | IRF3708	| Package_TO_SOT_THT:TO-220-3_Vertical |	http://www.irf.com/product-info/datasheets/data/irf3205.pdf				|
-|  R1-R3	 | 220k	 | R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal	 | https://www.reichelt.de/index.html?ACTION=7&LA=3&OPEN=0&INDEX=0&FILENAME=B300%2FNHMBX-SMA_DATA_EN.pdf		1W	|	https://www.reichelt.de/duennschichtwiderstand-axial-1-w-220-kohm-1-vi-mbe04140c2203-p233820.html | 
-|  R4-R6	 | 330	 | R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal | 	https://www.reichelt.de/elko-radial-10-uf-50-v-105-c-low-esr-fr-a-10u-50-p200268.htmlhelt.de/documents/datenblatt/B300/NGMBX-SMA_DATA_E.pdf			|	https://www.reichelt.de/duennschichtwiderstand-axial-0-6-w-330-ohm-1-vi-mbb02070c3300-p233724.html | 
+|  R1-R3	 | 220k	 | DIN0414_L11.9mm_D4.5mm_P15.24mm	 | https://www.reichelt.de/index.html?ACTION=7&LA=3&OPEN=0&INDEX=0&FILENAME=B300%2FNHMBX-SMA_DATA_EN.pdf		1W	|	https://www.reichelt.de/duennschichtwiderstand-axial-1-w-220-kohm-1-vi-mbe04140c2203-p233820.html | 
+|  R4-R6	 | 330	 | DIN0207_L6.3mm_D2.5mm_P10.16mm | 	https://www.reichelt.de/elko-radial-10-uf-50-v-105-c-low-esr-fr-a-10u-50-p200268.htmlhelt.de/documents/datenblatt/B300/NGMBX-SMA_DATA_E.pdf			|	https://www.reichelt.de/duennschichtwiderstand-axial-0-6-w-330-ohm-1-vi-mbb02070c3300-p233724.html | 
 |  R7	     | 100k	 | SMD:R_0603_1608Metric	 | 				 |  |
 |  T1-T3	 | ZMPT107-1	 | ZMPT107	 | 	|	https://de.aliexpress.com/item/10000007567815.html | 
-|  U1	 | Lolin32	 | REM:Lolin32_gesockelt | 	|	https://de.aliexpress.com/item/4000340140634.html | 
-|  U2	 | USR-ES1	 | REM:USR-ES1_gesockelt | 	    | https://de.aliexpress.com/item/4000923964703.html			 | 
+|  U1	 | Lolin32	 | Lolin32_gesockelt | 	|	https://de.aliexpress.com/item/4000340140634.html | 
+|  U2	 | USR-ES1	 | USR-ES1_gesockelt | 	    | https://de.aliexpress.com/item/4000923964703.html			 | 
 
 Die KiCad und Gerberdateien liegen im Projekt.
 
