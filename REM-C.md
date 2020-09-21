@@ -11,7 +11,7 @@
 
 
 ## Gehäuse
-![REM-C_Gehause](pictures/REM-C-Gehäuse.jpg)
+![REM-C_Gehause](pictures/REM-C-Gehauuse.jpg)
 
 ### Bilder
 ![REM-C_Bild1](pictures/REM-C_20200921_190708.jpg)
