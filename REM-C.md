@@ -30,8 +30,9 @@ J8 ist ein Erweiterungsteckplatz. Über ihn kann evtl. eine KNX-Schnittstelle na
 Es stehht der I2C-Bis, SPI-Bus GND, +3.3V, +5V und der geschaltete GND zur Verfügung.
 
 ### Stückliste
-|Bezeichnung|Wert|Bauform|Datenblatt|Link|
-|--------|--------|------|
+
+|Bezeichnung|Wert|Bauform|Datenblatt|Link|  
+|--------|--------|------|  
 |  C1, C3-C5 | 100nF | MD:C_0603_1608Metric       |  |
 |  C2, C6	 |  10uF | THT:CP_Radial_D5.0mm_P2.00mm |  |
 |  C7	     |   1uF | SMD:C_0805_2012Metric |	 |
@@ -56,7 +57,7 @@ Die Platine ist doppelseitig ausgeführt.
 Je nach geplanter Spannungsversorgung werden entweder J4 und PS1 bestückt (230V AC) oder nur J5 (DC 5V)
 Das ESP32-Board U1 und die Ethernetanschaltung U2 sind steckbar ausgeführt.
 
-![REM-C_Board_3d_1](pictures/REM-C-Board_3d_1.jpg)
+![REM-C_Board_3d_1](pictures/REM-C-Board_3d_1.jpg)  
 Hier sind beide Optionen (230V und5V gleichzeitig angezeigt)
 
 ![REM-C_Board_3d_2](pictures/REM-C-Board_3d_2.jpg)
@@ -78,14 +79,14 @@ ausgewählt werden welcher Teil gedruckt werden soll. Die ersten 4 werden benöt
  * *all*
  * *assembled*
 ### Bilder
-Leere Platine vor der Bestückung:
+Leere Platine vor der Bestückung:  
 ![REM-C_Bild1](pictures/REM-C_20200921_190708.jpg)
 ![REM-C_Bild1](pictures/REM-C_20200921_190718.jpg)
 
-Bestückte Platine:
+Bestückte Platine:  
 ![REM-C_Bild1](pictures/REM-C_20200921_190811.jpg)
 ![REM-C_Bild1](pictures/REM-C_20200921_190843.jpg)
 
-Im Gehäuse:
+Im Gehäuse:  
 ![REM-C_Bild1](pictures/REM-C_20200921_190859.jpg)
 ![REM-C_Bild1](pictures/REM-C_20200921_191413.jpg)
