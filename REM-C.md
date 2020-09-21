@@ -31,11 +31,11 @@ Es stehht der I2C-Bis, SPI-Bus GND, +3.3V, +5V und der geschaltete GND zur Verf√
 
 ### St√ºckliste
 
-| Bezeichnung | Wert | Bauform | Datenblatt | Link |  
-| -------- | -------- | ------ |  
-|  C1, C3-C5 | 100nF | MD:C_0603_1608Metric       |  |
-|  C2, C6	 |  10uF | THT:CP_Radial_D5.0mm_P2.00mm |  |
-|  C7	     |   1uF | SMD:C_0805_2012Metric |	 |
+| Bezeichnung | Wert | Bauform | Datenblatt | Link |
+| -------- | -------- | ------ |  ---- | --- |
+|  C1, C3-C5 | 100nF | MD:C_0603_1608Metric   |    |  |
+|  C2, C6	 |  10uF | THT:CP_Radial_D5.0mm_P2.00mm |  | |
+|  C7	     |   1uF | SMD:C_0805_2012Metric |	 | |
 |  J1-J6     | Conn_01x02 | W237-102                   |	https://cdn-reichelt.de/documents/datenblatt/C100/AKL073%23RIA.pdf		|	https://www.reichelt.de/fahrstuhlklemme-2-pol-4-mm-rm-5-08-akl-073-02-p36620.html |
 |   J7	     | Conn_02x05_Odd_Even | PinHeader_2x05_P2.54mm_Vertical |	https://cdn-reichelt.de/documents/datenblatt/C140/DS_MPE_087.pdf	|	https://www.reichelt.de/stiftleisten-2-54-mm-2x05-gerade-mpe-087-2-010-p119895.html |
 |   J8	     | Conn_02x06_Odd_Even | PinHeader_2x06_P2.54mm_Vertical | |				|
