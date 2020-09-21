@@ -31,8 +31,8 @@ Es stehht der I2C-Bis, SPI-Bus GND, +3.3V, +5V und der geschaltete GND zur Verf√
 
 ### St√ºckliste
 
-|Bezeichnung|Wert|Bauform|Datenblatt|Link|  
-|--------|--------|------|  
+| Bezeichnung | Wert | Bauform | Datenblatt | Link |  
+| -------- | -------- | ------ |  
 |  C1, C3-C5 | 100nF | MD:C_0603_1608Metric       |  |
 |  C2, C6	 |  10uF | THT:CP_Radial_D5.0mm_P2.00mm |  |
 |  C7	     |   1uF | SMD:C_0805_2012Metric |	 |
