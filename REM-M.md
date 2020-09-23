@@ -26,9 +26,9 @@ ausgewählt werden welcher Teil gedruckt werden soll. Die ersten 4 werden benöt
  * *assembled*
 
 ### Bilder
-![REM-M_Bild1](pictures/REM-M-Oberteil.jpg)
-![REM-M_Bild1](pictures/REM-M-Oberteil-mit-Klammer.jpg)
-![REM-M_Bild2](pictures/REM-M-Unterteil.jpg)
-![REM-M_Bild2](pictures/REM-M_1.jpg)
-![REM-M_Bild2](pictures/REM-M_2.jpg)
+![REM-M_Bild1](pictures/REM-M-Oberteil.jpg)  
+![REM-M_Bild2](pictures/REM-M-Oberteil-mit-Klammer.jpg)  
+![REM-M_Bild3](pictures/REM-M-Unterteil.jpg)  
+![REM-M_Bild4](pictures/REM-M_1.jpg)  
+![REM-M_Bild5](pictures/REM-M_2.jpg)  
 
