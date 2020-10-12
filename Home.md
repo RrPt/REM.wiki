@@ -55,6 +55,9 @@ Pro REM-MM Platine:
 Für die Platinen des REM-M Moduls stehen die KICAD Pläne und 
 die 3D-Modelle der Gehäuse (SCAD) zur Verfügung. 
 
+## Kalibrierung
+Die Genauigkeit der Messwerte kann durch eine [[Kalibrierung]] verbessert werden.
+Diese ist im Wiki unter [[Kalibrierung]] beschrieben. 
 ## Status
 Das Projekt ist noch in der Entwicklung (Stand September 2020), 
 allerdings sins sowohl Platinen als auch Gehäuse fertig.
