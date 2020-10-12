@@ -22,9 +22,9 @@ In der Mitte das ESP32 Entwicklerboard Wemos LOLIN32 mit dem ESP32.
 Da das Modul im Schaltschrank eingesetzt werden soll, und dort normalerweise kein WLAN verfügbar ist (Stahlschrank), 
 erfolgt die Netzwerkanbindung über ein W5500 Ethernetmodul  (USR-ES1).
 
-Die Messmodule werden über den REM-Bus (J7) mit 3.3V Spannung versorgt. Diese kann vom Mikrocontroller über Pin 32
+Die Messmodule werden über den [[REM-Bus]] (J7) mit 3.3V Spannung versorgt. Diese kann vom Mikrocontroller über Pin 32
 abgeschaltet werden (GND geschaltet). 
-Die Kommunikation mit den Messmodulern erfolgt über den I2C Bus auf Pins 5 und 6 des REM-Bus (J7).
+Die Kommunikation mit den Messmodulern erfolgt über den I2C Bus auf Pins 5 und 6 des [[REM-Bus]] (J7).
 
 J8 ist ein Erweiterungsteckplatz. Über ihn kann evtl. eine KNX-Schnittstelle nachgerüstet ein Display angeschlossen werden.
 Es stehht der I2C-Bis, SPI-Bus GND, +3.3V, +5V und der geschaltete GND zur Verfügung.

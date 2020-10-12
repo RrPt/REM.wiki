@@ -1,12 +1,12 @@
 # REM-MH
-Die REM-MH Platine ist im REM-M Modul für die Verteilung des REM-Busses an die einzelnen REM-MM Platinen zuständig.
+Die REM-MH Platine ist im REM-M Modul für die Verteilung des [[REM-Bus]]ses an die einzelnen [[REM-MM]] Platinen zuständig.
 
 Der Bus wird über ein I2C Multiplexer IC jeweils genau an eine REM-MM Platine weitergeleitet.
 Dabei wird die Adresse des Multiplexer-ICs mit Jumper J5 eingestellt  (0x70 bis 0x77).
 Die beiden REM-M Module hängen dann an den Sub-Bussen 0 und 1.
 
 Es darf im gesamten System immer nur ein REM-Subbus aktiv geschaltet sein!
-Dies ist erforderlich, da die MessModule REM-MM eine feste, nicht einstellbare I2C Adresse haben.
+Dies ist erforderlich, da die MessModule [[REM-MM]] eine feste, nicht einstellbare I2C Adresse haben.
 
 ## Adressierung
 Die Adressierung des Messmuduls erfolgt über 2 Bytes, das erste liefert die Adresse des REM-M (über obigen Jumper J5 eingestellt)
@@ -16,10 +16,10 @@ Die Module werden in der Software also z.B. über 0x7000  oder 0x7201  angesproc
 ## Schaltplan
 ![REM-MH_Schaltplan](pictures/REM-MH-Schaltplan.jpg)
 
-Die beiden oberen REM-Bis Connectoren J1 und J2 sind parallel geschaltet. Damit gibt es 2 Möglichkeiten die Module mit dem REM-C zu berbinden:
- * Seriell: REM-C wird über ein REM-BUS-Kabel mit dem ersten REM-M verbunden.
+Die beiden oberen REM-Bis Connectoren J1 und J2 sind parallel geschaltet. Damit gibt es 2 Möglichkeiten die Module mit dem [[REM-C]] zu berbinden:
+ * Seriell: [[REM-C]] wird über ein [[REM-BUS]]-Kabel mit dem ersten REM-M verbunden.
   Von diesem werden über den zweiten Stecker die weiteren Module seriell angeschlossen
- * Parallel: Vom REM-C geht ein langes REM-Bus-KAbel ab, auf welches für jedes REM-M Modul ein Stecker aufgecrimp ist.
+ * Parallel: Vom [[REM-C]] geht ein langes [[REM-Bus]]-Kabel ab, auf welches für jedes [[REM-M]] Modul ein Stecker aufgecrimp ist.
 
 ### Stückliste
 

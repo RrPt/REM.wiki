@@ -7,7 +7,7 @@ Die Stromwandler werden an J3 angeschlossen (links oben). Diese werden über Tif
 Rechts oben der das IO-IC (MCP23008), darüber kann ein Reset des ADE7816 ausgelöst werden (Port7) sowie die LED angesteuert und der Taster abgefragt werden.
 Die restlichen Anschlüsse sind für zukünftige Erweiterungen.
 
-Die Spannungssignale werden über den REM-Bus von REM-C geliefert und kommen bei J1 an. Da der ADE7816 nur eine Phase messen kann, 
+Die Spannungssignale werden über den [[REM-Bus]] von [[REM-C]] geliefert und kommen bei J1 an. Da der ADE7816 nur eine Phase messen kann, 
 müssen die angeschlossenen Stromkreise alle auf der selben Phase liegen. Welche der 3 Phasen dies ist kann über den Jumper J2 eingestellt werden.
 
 
