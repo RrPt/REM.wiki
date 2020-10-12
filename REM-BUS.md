@@ -17,4 +17,4 @@ die Platinen [[REM-MH]] mit den Messpalatinen [[REM-MM]]
 | 10 | GNDA | Analog Masse, Bezug für VP1..VP3 |
 
 ## Schaltplan
-![REM-Bus-Schaltplan](pictures/REM-Bus-Plan.jpg)
+![REM-Bus-Schaltplan](pictures/REM-BUS-Plan.jpg)
