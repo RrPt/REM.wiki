@@ -3,7 +3,7 @@
 Die Kalibrierung beruht darauf, dass die Messwerte mit einer Referenzmessung verglichen wird.
 Anschließend werden die Parameter (Offset und Gain) so angepasst, dass der Referenzwert möglichst genau erreicht wird.
 
-Die Kalibrierung sollte in unten angegebener Reihenfolge durchgeführt werden, insbesondere muss die Stromakalibrierung am Anfang durchgeführt werden und die Phasenkalibrierung vor den Leistungskalibrierungen.
+Die Kalibrierung sollte in unten angegebener Reihenfolge durchgeführt werden, insbesondere muss die Stromkalibrierung am Anfang durchgeführt werden und die Phasenkalibrierung vor den Leistungskalibrierungen.
 
 In meinen Beispielen wurde als Referenz ein Siemens Sentron PAC3200 verwendet.
 Das verwendete Referenzgerät entscheidet über die Genauigkeit der Kalibrierung.
@@ -18,7 +18,7 @@ In meinem Beispiel ist das 192.168.22.136
 Die Stromkalibrierung (Gain Calibration) ist immer erforderlich, da Sie die Abweichungen der einzelnen Kanäle untereinander ausgleicht.
 Im REM Projekt wird diese Kalibrierung auch gleich verwendet um die Umrechnung in physikalische Einheiten vorzunehmen.
 
-Sie wird unter http://\<IP>/KalibCurrent durchgeführt.
+Sie wird unter http://\<IP>/KalibCurrent durchgeführt.  
 ![Kalib-Strom](pictures/Kalib-Strom.jpg)
 
 In der Spalte "Modul" werden alle erkannten Module aufgelistet.   
@@ -32,14 +32,14 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 #### Ablauf der Kalibrierung:  
 ##### Gainkalibrierung:
 1. Alle 6 Sensoren eines Moduls werden an den Referenzstromkreis angeschlossen.
-1. An den Stromkreis wird eine konstante (ideal ohmsche) Last angeschlossen. Die Leistung ist im idealfall im oberen Bereich.
+1. An den Stromkreis wird eine konstante (ideal ohmsche) Last angeschlossen. Die Leistung ist im Idealfall im oberen Bereich.
     In meinem Fall ein Heizlüfter mit ca. 2200W Leistung.
 1. Der Strom wird mit dem Referenzmessgerät gemessen,
     in meinem Fall 9.69 A
 1. Dieser Wert wird in Feld 3 (Spalte Strom [A] oben) eingetragen und dann beim zu kalibrierenden Modul der Button "Kalib Gain" gedrückt 
-1. Daraufhin wird für diese Modul der Gainwert berechnet, der erforderlich ist um diesen Wert zu messen.
+1. Daraufhin wird für dieses Modul der Gainwert berechnet, der erforderlich ist um diesen Wert zu messen.
    Der errechnete Gain Wert wird in der Spalte Gain angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Strom [A]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Strom [A]" angezeigt werden. 
 
 ##### Offsetkalibrierung:
 1. Alle 6 Sensoren eines Moduls werden an den Referenzstromkreis angeschlossen.
@@ -48,15 +48,15 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
    dann muss der Offset manuell so gesetzt werden (z.B. auf 1000000), dass hier überall Werte ungleich 0 stehen.
    Siehe unten manuelle Offseteinstellung
 1. Beim zu kalibrierenden Modul wird der Button "KalibOffset" gedrückt 
-1. Daraufhin wird für diese Modul der Offsetwert berechnet, der erforderlich ist um den Strom 0A zu messen.
+1. Daraufhin wird für dieses Modul der Offsetwert berechnet, der erforderlich ist um den Strom 0A zu messen.
    Der errechnete Offset Wert wird in der Spalte Offset angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Strom [A]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Strom [A]" angezeigt werden. 
 1. evtl. sind die letzten beiden Schritte zu wiederholen
 
 ##### Abspeichern:
-Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, alerdings nicht dauerhaft gespeichert,
-d.h. nach einem Neustart sind die Paramerter zurückgesetzt.
-Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Falshspeicher des ESP32 vorgenommen werden.
+Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, allerdings nicht dauerhaft gespeichert,
+d.h. nach einem Neustart sind die Parameter zurückgesetzt.
+Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Flashspeicher des ESP32 vorgenommen werden.
 Dann werden diese vom ESP32 nach einem Neustart wieder richtig gesetzt.
 
 ##### manuelle Gaineinstellung
@@ -90,7 +90,7 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 1. Dieser Wert wird in der Obersten Zeile in der Spalte Spannung [V] eingetragen und dann beim zu kalibrierenden Modul der Button "Kalib Gain" gedrückt 
 1. Daraufhin wird für diese Modul der Gainwert berechnet, der erforderlich ist um diesen Wert zu messen.
    Der errechnete Gain Wert wird in der Spalte Gain angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Spannung [V]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Spannung [V]" angezeigt werden. 
 
 ##### Offsetkalibrierung:
 1. Die Messpannung wird vom [[REM-C]] Modul getrennt oder der Jumper auf [[REM-MM]] entfernt.
@@ -100,13 +100,13 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 1. Beim zu kalibrierenden Modul wird der Button "KalibOffset" gedrückt 
 1. Daraufhin wird für diese Modul der Offsetwert berechnet, der erforderlich ist um die Spannung 0V zu messen.
    Der errechnete Offset Wert wird in der Spalte Offset angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Spannung [V]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Spannung [V]" angezeigt werden. 
 1. evtl. sind die letzten beiden Schritte zu wiederholen
 
 ##### Abspeichern:
-Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, alerdings nicht dauerhaft gespeichert,
-d.h. nach einem Neustart sind die Paramerter zurückgesetzt.
-Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Falshspeicher des ESP32 vorgenommen werden.
+Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, allerdings nicht dauerhaft gespeichert,
+d.h. nach einem Neustart sind die Parameter zurückgesetzt.
+Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Flashspeicher des ESP32 vorgenommen werden.
 Dann werden diese vom ESP32 nach einem Neustart wieder richtig gesetzt.
 
 ##### manuelle Gaineinstellung
@@ -145,8 +145,9 @@ Anmerkung: Im einfachsten Fall wird diese Kalibrierung mit einer ohmschen Last d
 
 ##### Abspeichern:
 Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, alerdings nicht dauerhaft gespeichert,
-d.h. nach einem Neustart sind die Paramerter zurückgesetzt.
-Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Falshspeicher des ESP32 vorgenommen werden.
+Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, allerdings nicht dauerhaft gespeichert,
+d.h. nach einem Neustart sind die Parameter zurückgesetzt.
+Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Flashspeicher des ESP32 vorgenommen werden.
 Dann werden diese vom ESP32 nach einem Neustart wieder richtig gesetzt.
 
 ## Wirkleistungskalibrierung
@@ -171,7 +172,7 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 1. Dieser Wert wird in der Zeile1 bei Spalte Leistung [W] eingetragen und dann beim zu kalibrierenden Modul der Button "Kalib Gain" gedrückt 
 1. Daraufhin wird für diese Modul der Gainwert berechnet, der erforderlich ist um diesen Wert zu messen.
    Der errechnete Gain Wert wird in der Spalte Gain angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Leistung [W]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Leistung [W]" angezeigt werden. 
 
 ##### Offsetkalibrierung:
 1. Alle 6 Sensoren eines Moduls werden an den Referenzstromkreis angeschlossen.
@@ -181,12 +182,12 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 1. Beim zu kalibrierenden Modul wird der Button "KalibOffset" gedrückt 
 1. Daraufhin wird für diese Modul der Offsetwert berechnet, der erforderlich ist um die Leistung 0 W zu messen.
    Der errechnete Offset Wert wird in der Spalte Offset angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Leistung [W]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Leistung [W]" angezeigt werden. 
 
 ##### Abspeichern:
-Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, alerdings nicht dauerhaft gespeichert,
-d.h. nach einem Neustart sind die Paramerter zurückgesetzt.
-Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Falshspeicher des ESP32 vorgenommen werden.
+Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, allerdings nicht dauerhaft gespeichert,
+d.h. nach einem Neustart sind die Parameter zurückgesetzt.
+Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Flashspeicher des ESP32 vorgenommen werden.
 Dann werden diese vom ESP32 nach einem Neustart wieder richtig gesetzt.
 
 ##### manuelle Gaineinstellung
@@ -218,16 +219,16 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 #### Ablauf der Kalibrierung:  
 ##### Gainkalibrierung:
 1. Alle 6 Sensoren eines Moduls werden an den Referenzstromkreis angeschlossen.
-1. An den Stromkreis wird eine konstante (ideal induktive oder kapazitive) Last anggeschlossen. Die Leistung ist im idealfall im oberen Bereich.
+1. An den Stromkreis wird eine konstante induktive oder kapazitive Last angeschlossen, d.h. es muss eine Phasenverschiebung zwischen Strom und Spannung vorhanden sein. Die Leistung ist im idealfall im oberen Bereich.
 3. Falls eine solche Last nicht verfügbar ist, kann auch mit einem Trick weiter verfahren werden:
-   Der Jumper zur AUswahl der Phase wird bewusst auf eine andere Phase gesteckt. Damit kann man eine Phasenverschiebung von 60° mit einer ohmschen Last erreichen.
+   Der Jumper zur Auswahl der Phase wird bewusst auf eine andere Phase gesteckt. Damit kann man eine Phasenverschiebung von 60° mit einer ohmschen Last erreichen.
    In meinem Fall habe ich das mit dem bekannten Heizlüfter gemacht.
 1. Die Blindleistung wird mit dem Referenzmessgerät gemessen (das natürlich genauso angeschlossen werden muss),
     in meinem Fall -985 W (diesmal nur auf Stufe 1)
 1. Dieser Wert wird in der Zeile1 bei Spalte Leistung [W] eingetragen und dann beim zu kalibrierenden Modul der Button "Kalib Gain" gedrückt 
 1. Daraufhin wird für diese Modul der Gainwert berechnet, der erforderlich ist um diesen Wert zu messen.
    Der errechnete Gain Wert wird in der Spalte Gain angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Blindleistung [W]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Blindleistung [W]" angezeigt werden. 
 
 ##### Offsetkalibrierung:
 1. Alle 6 Sensoren eines Moduls werden an den Referenzstromkreis angeschlossen.
@@ -237,12 +238,12 @@ Für jeden Kanal werden in den folgenden Spalte die Werte angezeigt:
 1. Beim zu kalibrierenden Modul wird der Button "KalibOffset" gedrückt 
 1. Daraufhin wird für diese Modul der Offsetwert berechnet, der erforderlich ist um die Leistung 0 W zu messen.
    Der errechnete Offset Wert wird in der Spalte Offset angezeigt.
-   Inner halb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Blindleistung [W]" angezeigt werden. 
+   Innerhalb einiger Sekunden muss dann auch der richtige Wert in der Spalte "Blindleistung [W]" angezeigt werden. 
 
 ##### Abspeichern:
-Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, alerdings nicht dauerhaft gespeichert,
-d.h. nach einem Neustart sind die Paramerter zurückgesetzt.
-Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Falshspeicher des ESP32 vorgenommen werden.
+Die berechneten Kalibrierparameter sind im jeweiligen ADE7816 eingetragen, allerdings nicht dauerhaft gespeichert,
+d.h. nach einem Neustart sind die Parameter zurückgesetzt.
+Wenn alle angezeigten Module kalibriert sind, kann über den Button "All Para to Flash" eine Sicherung der Parameter in den Flashspeicher des ESP32 vorgenommen werden.
 Dann werden diese vom ESP32 nach einem Neustart wieder richtig gesetzt.
 
 ##### manuelle Gaineinstellung
