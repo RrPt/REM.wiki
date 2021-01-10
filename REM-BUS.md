@@ -1,7 +1,7 @@
 # REM-Bus
 Der REM-Bus verbindet das Controller-Modul [[REM-C]] mit den einzelnen 
 Messmodulen [[REM-M]]. Innerhalb des Messmodules verbindet der REM-Bus 
-die Platinen [[REM-MH]] mit den Messpalatinen [[REM-MM]]
+die Platinen [[REM-MH]] mit den Messplatinen [[REM-MM]]
 ## Pinbelegung
 | PIN | Funktion | Beschreibung |
 | -------- | -------- | ------ |
@@ -18,3 +18,11 @@ die Platinen [[REM-MH]] mit den Messpalatinen [[REM-MM]]
 
 ## Schaltplan
 ![REM-Bus-Schaltplan](pictures/REM-BUS-Plan.jpg)
+
+## Kabellängen
+| Kabel | Länge | Stecker |
+| -------- | -------- | ------ |
+| REMC-REMMH | 80mm |  |
+| REMMH-REMMH | 24mm | gleichseitig |
+| REMC-REMMM | 28mm | gegenseitig |
+| Sensor-REMMM | beliebig | GND-Anschluss um 11mm kürzer |
